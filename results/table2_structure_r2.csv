@@ -1,0 +1,7 @@
+target,K,global_cv_R2,median_per_zone_R2,n_negative_zones,pct_diurnal_ceiling
+occupancy,1,0.8443,0.5831,98,29.8
+occupancy,2,0.9606,0.8925,23,82.7
+occupancy,3,0.9778,0.9415,6,91.1
+energy_kwh,1,0.7042,0.5747,96,35.7
+energy_kwh,2,0.9190,0.8982,11,82.7
+energy_kwh,3,0.9562,0.9496,1,91.1

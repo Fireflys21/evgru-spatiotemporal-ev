@@ -1,21 +1,32 @@
 cff-version: 1.2.0
-message: "If you use this code, please cite the paper as below."
-title: "EVGRU: Spatiotemporal Forecasting of Electric Vehicle Charging Demand from Urban Traffic Flows via Graph Neural Networks"
+message: "If you use this code or verified results, please cite the paper below."
+title: "EVGRU: Adaptive Archetype-Anchored Spatiotemporal Forecasting of Urban Electric Vehicle Charging Demand"
+version: 2.0.0
+year: 2026
+license: Apache-2.0
 authors:
   - family-names: Williams
     given-names: Akinwumi Akinsola
     affiliation: "Intelligame Lab, University of Electronic Science and Technology of China"
+  - family-names: Noeiaghdam
+    given-names: Samad
+    affiliation: "Institute of Mathematics, Henan Academy of Sciences"
+  - family-names: Chen
+    given-names: Weilong
+    affiliation: "Intelligame Lab, University of Electronic Science and Technology of China"
   - family-names: Zhang
     given-names: Yanru
     affiliation: "Intelligame Lab, University of Electronic Science and Technology of China"
-year: 2026
-license: Apache-2.0
 preferred-citation:
   type: article
-  title: "Spatiotemporal Forecasting of Electric Vehicle Charging Demand from Urban Traffic Flows via Graph Neural Networks"
+  title: "EVGRU: Adaptive Archetype-Anchored Spatiotemporal Forecasting of Urban Electric Vehicle Charging Demand"
   authors:
     - family-names: Williams
       given-names: Akinwumi Akinsola
+    - family-names: Noeiaghdam
+      given-names: Samad
+    - family-names: Chen
+      given-names: Weilong
     - family-names: Zhang
       given-names: Yanru
   journal: "IEEE Transactions on Smart Grid"
