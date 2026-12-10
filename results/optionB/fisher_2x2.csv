@@ -1,0 +1,3 @@
+target,n_ov,n_day,ov_pk_night,ov_pk_other,day_pk_night,day_pk_other,p_fisher_night22_06,day_pk_10_16,ov_pk_10_16,p_fisher_day10_16
+occupancy,260,15,188,72,3,12,6.998128159751436e-05,12,27,4.307509580069006e-09
+volume,239,36,194,45,8,28,4.8777134002089546e-12,24,12,4.389158809961131e-17

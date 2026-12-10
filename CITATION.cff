@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code or verified results, please cite the paper below."
-title: "EVGRU: Adaptive Archetype-Anchored Spatiotemporal Forecasting of Urban Electric Vehicle Charging Demand"
-version: 2.0.0
+title: "EVGRU: Adaptive Periodic-Anchored Spatiotemporal Forecasting of Urban Electric Vehicle Charging Demand"
+version: 2.1.0
 year: 2026
 license: Apache-2.0
 authors:
@@ -19,7 +19,7 @@ authors:
     affiliation: "Intelligame Lab, University of Electronic Science and Technology of China"
 preferred-citation:
   type: article
-  title: "EVGRU: Adaptive Archetype-Anchored Spatiotemporal Forecasting of Urban Electric Vehicle Charging Demand"
+  title: "EVGRU: Adaptive Periodic-Anchored Spatiotemporal Forecasting of Urban Electric Vehicle Charging Demand"
   authors:
     - family-names: Williams
       given-names: Akinwumi Akinsola
